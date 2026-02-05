@@ -10,7 +10,9 @@
     --color-purple: #d500f9;
     --color-blue: #2979ff;
     --color-white: #ffffff;
+    --color-white: #ffffff;
     --color-dark: #212121;
+    --color-green: #00c853;
 
     --font-heading: 'Fredoka One', cursive;
     --font-body: 'Baloo 2', cursive;
@@ -24,6 +26,7 @@ body.theme-night {
     --color-pink: #ff4081;
     --color-yellow: #ffd740;
     --color-cyan: #69f0ae;
+    --color-green: #00e676;
 }
 
 body.theme-rainbow {
@@ -31,6 +34,7 @@ body.theme-rainbow {
     /* Improve readability on bright rainbow */
     --text-primary: #fff;
     --shadow-pop: 0 8px 0 rgba(0, 0, 0, 0.5);
+    --color-green: #00ff00;
 }
 
 body.theme-pink {
@@ -42,6 +46,7 @@ body.theme-pink {
     --color-white: #fff;
     --color-dark: #880e4f;
     --color-blue: #2962ff;
+    --color-green: #00c853;
 }
 
 * {
