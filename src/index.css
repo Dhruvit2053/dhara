@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Baloo+2:wght@400;600;800&display=swap');
+
+:root {
+    /* Default (Party Theme) */
+    --bg-primary: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    --text-primary: #ffffff;
+    --color-pink: #ff007f;
+    --color-yellow: #ffeb3b;
+    --color-cyan: #00e5ff;
+    --color-purple: #d500f9;
+    --color-blue: #2979ff;
+    --color-white: #ffffff;
+    --color-dark: #212121;
+
+    --font-heading: 'Fredoka One', cursive;
+    --font-body: 'Baloo 2', cursive;
+
+    --shadow-pop: 0 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+body.theme-night {
+    --bg-primary: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+    --text-primary: #f0f0f0;
+    --color-pink: #ff4081;
+    --color-yellow: #ffd740;
+    --color-cyan: #69f0ae;
+}
+
+body.theme-rainbow {
+    --bg-primary: linear-gradient(45deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #9400d3);
+    /* Improve readability on bright rainbow */
+    --text-primary: #fff;
+    --shadow-pop: 0 8px 0 rgba(0, 0, 0, 0.5);
+}
+
+body.theme-pink {
+    --bg-primary: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 100%);
+    --text-primary: #880e4f;
+    --color-pink: #ff80ab;
+    --color-yellow: #ff9100;
+    --color-cyan: #00bcd4;
+    --color-white: #fff;
+    --color-dark: #880e4f;
+    --color-blue: #2962ff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    /* Prevent selection for game feel */
+}
+
+body {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    overflow: hidden;
+    /* Game screen usually fixed */
+    height: 100vh;
+    width: 100vw;
+    transition: background 0.5s ease;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+    text-shadow: 2px 2px 0px #000;
+    letter-spacing: 1px;
+}
+
+button {
+    font-family: var(--font-heading);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Animations */
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes popIn {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    80% {
+        transform: scale(1.1);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.animate-pop {
+    animation: popIn 0.5s ease-out forwards;
+}
+
+.cursor-knife {
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l18-18"/><path d="M7 21l14-14"/></svg>') 16 16, auto;
+}
