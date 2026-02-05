@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import confetti from 'canvas-confetti';
-import PopupCompliments from './PopupCompliments';
+
 
 const Celebration = ({ onReplay, onOpenGift }) => {
     useEffect(() => {
@@ -34,7 +34,7 @@ const Celebration = ({ onReplay, onOpenGift }) => {
 
     return (
         <div style={{ textAlign: 'center', zIndex: 10, position: 'relative', width: '100%', height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center' }}>
-            <PopupCompliments />
+
 
             <motion.div
                 initial={{ scale: 0.5, opacity: 0 }}
